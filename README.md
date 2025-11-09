@@ -1,16 +1,28 @@
-# mobileprog_week08
+# Week 08 - Flutter Form App (SharedPreferences)
 
-A new Flutter project.
+**Nama:** Muhammad Syafir  
+**NIM:** 231012002  
 
-## Getting Started
+## 🎯 Deskripsi
+Aplikasi ini merupakan tugas Minggu ke-08 Pemrograman Mobile.  
+Fitur utama aplikasi:
+- Input data pengguna (Nama Lengkap, Email, Password, Konfirmasi Password)
+- Validasi form di semua field
+- Fitur "Lihat Password" 👁
+- Penyimpanan data menggunakan SharedPreferences
+- Tema warna konsisten (Teal)
 
-This project is a starting point for a Flutter application.
+## 🧠 Teknologi
+- Flutter 3.35.6  
+- Dart 3.9.x  
+- SharedPreferences Plugin  
 
-A few resources to get you started if this is your first Flutter project:
+## 📱 Screenshot
+| Tampilan Form | SnackBar |
+|---------------|-----------|
+| ![Form](screenshots/form.png) | ![SnackBar](screenshots/snackbar.png) |
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🚀 Cara Menjalankan
+```bash
+flutter pub get
+flutter run -d edge
