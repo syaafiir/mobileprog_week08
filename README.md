@@ -20,7 +20,7 @@ Fitur utama aplikasi:
 ## 📱 Screenshot
 | Tampilan Form | SnackBar |
 |---------------|-----------|
-| ![Form](screenshots/form.png) | ![SnackBar](screenshots/snackbar.png) |
+| ![Form](![alt text](image.png)) | ![SnackBar](![alt text](image-1.png)) |
 
 ## 🚀 Cara Menjalankan
 ```bash
